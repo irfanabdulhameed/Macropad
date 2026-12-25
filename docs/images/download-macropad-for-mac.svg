@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="56" viewBox="0 0 248 56" role="img" aria-label="Download Macropad for Mac">
+  <title>Download Macropad for Mac</title>
+  <rect width="248" height="56" rx="28" fill="#4FD3B8"/>
+  <g fill="none" stroke="#0E2622" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 16.5v15.5"/>
+    <path d="M32 25.5l7 7 7-7"/>
+    <path d="M30.500 39.500h17"/>
+  </g>
+  <text x="62" y="34.300" fill="#0E2622" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Download for Mac</text>
+</svg>
