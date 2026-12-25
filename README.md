@@ -25,10 +25,7 @@ Macropad is a free Mac app that adds controls to the trackpad you already have. 
 
 ## Volume and brightness on the edges
 
-<table>
-<tr>
-<td width="46%"><img src="docs/images/mac-trackpad-fine-volume-steps.webp" alt="Sliding up the right edge of the trackpad changes the volume quickly. Moving the finger inwards changes it in much smaller steps."></td>
-<td width="54%" valign="middle">
+<p align="center"><img width="440" src="docs/images/mac-trackpad-fine-volume-steps.webp" alt="Sliding up the right edge of the trackpad changes the volume quickly. Moving the finger inwards changes it in much smaller steps."></p>
 
 Slide the **right edge** for volume and the **left edge** for screen brightness.
 
@@ -38,28 +35,17 @@ Brightness follows the screen your pointer is on. **External monitors** work too
 
 An edge can also scroll, zoom, switch tabs, undo, change desktops or dim the keyboard light.
 
-</td>
-</tr>
-</table>
-
 ## Draw a shape to do something
 
 <img src="docs/images/mac-trackpad-shapes-you-draw.png" width="100%" alt="Four trackpad gestures that work from the start: a circle opens Mission Control, a tick opens Notes, a roof shows the app's windows, and a corner shows the desktop">
 
 Four shapes work from the start. Change what they do, or teach Macropad your own by drawing them a few times. A shape can open an app, a file or a link, run a Shortcut, press keys or type text.
 
-<table>
-<tr>
-<td width="54%" valign="middle">
-
-**It tells you what it saw.**
+### It tells you what it saw
 
 When a drawing isn't clear, Macropad doesn't guess. It lays your line over the closest shape and asks. One click teaches it your way of drawing that shape.
 
-</td>
-<td width="46%"><img src="docs/images/teach-a-trackpad-gesture.png" alt="Macropad isn't sure about a drawn tick. It shows the line over the closest shape with two buttons: This is a Tick, and New shape."></td>
-</tr>
-</table>
+<p align="center"><img width="440" src="docs/images/teach-a-trackpad-gesture.png" alt="Macropad isn't sure about a drawn tick. It shows the line over the closest shape with two buttons: This is a Tick, and New shape."></p>
 
 ## A different pad for every app
 
@@ -90,11 +76,11 @@ Click a part of the pad to change it, and drag a border to resize it. You can al
 A short introduction then takes you through the key, an edge, the map and your first shape.
 
 > [!NOTE]
-> Version 1.0 was tested on a Mac mini with simulated touches, and not yet on a real trackpad. On a MacBook or with a Magic Trackpad, open **Trackpad check** in the app first. It goes through every part and shows what works on your Mac.
+> Version 1.0 was tested on a Mac mini with simulated touches, and not yet on a real trackpad. On a MacBook or with a Magic Trackpad, open **Trackpad check** in the app first. It goes through the parts one by one and shows what works on your Mac. The music buttons, Mission Control and lock screen haven't been tried for real yet either, and some music players may not respond.
 
 ### What needs a permission, and what doesn't
 
-| Works right away | Needs the Accessibility permission |
+| No permission needed | Needs the Accessibility permission |
 |---|---|
 | Volume, mute, screen brightness, keyboard light | Pressing a keyboard shortcut or typing text |
 | Play, next and previous | Scroll, zoom, undo and tab sliders |
@@ -110,7 +96,7 @@ Looking for a free **BetterTouchTool alternative** for trackpad gestures, or a f
 | Paid app | Price | What it's for | What you get with Macropad |
 |---|---|---|---|
 | [BetterTouchTool](https://folivora.ai/) | $15, or $25 for lifetime updates | Customizing trackpads, mice and much more. It can do far more than Macropad | One ready-made pad with a map on screen, and little to set up |
-| [ZincWolf Trackpad](https://zincwolf.app/trackpad) | $19.99 for one Mac, no trial | Hold a key for edge sliders, top buttons and a draw pad. Needs Accessibility | The same idea for free. Sliders, music buttons and starter shapes work without that permission |
+| [ZincWolf Trackpad](https://zincwolf.app/trackpad) | $19.99 for one Mac, no trial | Hold a key for edge sliders, top buttons and a draw pad. Needs Accessibility | The same idea for free. Sliders, music buttons and starter shapes don't ask for that permission |
 | [EdgeBar](https://edgebar.xyz/)<br>[Haptiker](https://haptiker.app/)<br>[Slidr](https://setapp.com/apps/slidr) | $9<br>$7.99<br>from $4.99 | Sliding along the edges of the trackpad for volume, brightness and a few more controls | Edge sliders, plus a row of buttons, shapes you draw and a different layout for every app |
 
 Macropad doesn't move windows and doesn't add a middle click. If that's what you need, one of the paid apps is the better choice.
