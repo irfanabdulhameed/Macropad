@@ -155,7 +155,7 @@ Reading finger positions uses a private part of macOS, and the App Store doesn't
 
 ## Privacy
 
-Macropad never goes online. It has no account and no analytics, and your settings stay in one file on your Mac. It sees that the hold key is down and that another key was pressed, never which one. More in [PRIVACY.md](PRIVACY.md).
+Macropad never goes online. It has no account and no analytics, and your settings stay in one file on your Mac. While you use your Mac, it sees that the hold key is down and that another key was pressed, never which one. The only keys it saves are the shortcuts you record yourself. Read the [privacy policy](PRIVACY.md).
 
 ## Build it yourself
 
