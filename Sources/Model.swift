@@ -2,7 +2,7 @@ import AppKit
 import Carbon.HIToolbox
 import SwiftUI
 
-let appName = "Macropad"
+let appName = "Macropad", privacyPolicy = "https://irfanabdulhameed.vercel.app/macropad/privacy/"
 
 // MARK: - Keys
 

@@ -265,7 +265,8 @@ struct GeneralPage: View {
             }
             Card {
                 Text("Privacy").font(.system(size: 13, weight: .semibold))
-                Text("Touches and drawings stay on this Mac. \(appName) can tell that a key was pressed, never which one. It has no account and never goes online.").font(.system(size: 12)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                Text("Touches and drawings stay on this Mac. While you use your Mac, \(appName) can tell that a key was pressed, never which one. The only keys it saves are the shortcuts you record yourself. It has no account and never goes online.").font(.system(size: 12)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                Button("Read the privacy policy") { Kit.openURL(privacyPolicy) }.buttonStyle(SmallButtonStyle()).help("Opens in your browser")
             }
             Card {
                 Text("Open-source thanks").font(.system(size: 13, weight: .semibold))

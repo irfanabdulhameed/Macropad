@@ -177,8 +177,10 @@ final class KeyWatcher {
     func start() {
         guard timer == nil else { return }
         turn += 1; let turn = turn, run = Run(), t = DispatchSource.makeTimerSource(queue: queue)
+        // `run` belongs to the queue from here on, so the first pace is not read from it.
+        t.schedule(deadline: .now() + Self.watching, repeating: Self.watching, leeway: .milliseconds(3))
         t.setEventHandler { [weak self, weak t] in if let self, let t { self.poll(run, t, turn) } }
-        t.schedule(deadline: .now() + run.every, repeating: run.every, leeway: .milliseconds(3)); timer = t; t.resume()
+        timer = t; t.resume()
     }
     /// Nothing more arrives after this, not even a look that is already on its way.
     func stop() { timer?.cancel(); timer = nil; turn += 1 }

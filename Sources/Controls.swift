@@ -134,7 +134,7 @@ struct PermissionSteps: View {
             HStack(spacing: 10) { Image(systemName: model.allowed ? "checkmark.circle.fill" : "lock.open").font(.system(size: 24)).foregroundStyle(model.allowed ? Color.green : Color.accentColor); Text(model.allowed ? "All set" : "Let \(appName) press keys").font(.system(size: 17, weight: .semibold)) }
             if model.allowed { Text("Shortcuts, scrolling and typing now work from the pad.").fixedSize(horizontal: false, vertical: true) }
             else {
-                Text("To press a shortcut for you, \(appName) needs a macOS permission called \(Permission.name). macOS words it strongly, because an app with it could control your Mac. \(appName) uses it for one thing: pressing the shortcuts you put on the pad. It never goes online.").fixedSize(horizontal: false, vertical: true)
+                Text("To press a shortcut for you, \(appName) needs a macOS permission called \(Permission.name). macOS words it strongly, because an app with it could control your Mac. \(appName) uses it only for what you put on the pad: shortcuts, scrolling and typing. It never goes online.").fixedSize(horizontal: false, vertical: true)
                 VStack(alignment: .leading, spacing: 8) { step(1, "Open System Settings with the button below."); step(2, "Find \(appName) in the list. If it's missing, press + and choose it."); step(3, "Turn it on. This page changes by itself when it works.") }
                 Text("Volume, brightness, music, Mission Control and opening apps work without this. Nothing stops if you say no.").foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
             }
