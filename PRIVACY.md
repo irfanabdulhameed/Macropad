@@ -2,6 +2,8 @@
 
 Owner: Irfan Abdul Hameed. Last updated: 25 December 2026.
 
+Read it on the web: https://irfanabdulhameed.vercel.app/macropad/privacy/
+
 ## In short
 
 Macropad never goes online. It has no account, no analytics and no update check. Everything it knows stays on your Mac.

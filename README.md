@@ -76,7 +76,7 @@ Click a part of the pad to change it, and drag a border to resize it. You can al
 A short introduction then takes you through the key, an edge, the map and your first shape.
 
 > [!NOTE]
-> Version 1.0 was tested on a Mac mini with simulated touches, and not yet on a real trackpad. On a MacBook or with a Magic Trackpad, open **Trackpad check** in the app first. It goes through the parts one by one and shows what works on your Mac. The music buttons, Mission Control and lock screen haven't been tried for real yet either, and some music players may not respond.
+> Macropad was tested on a Mac mini with simulated touches, and not yet on a real trackpad. On a MacBook or with a Magic Trackpad, open **Trackpad check** in the app first. It goes through the parts one by one and shows what works on your Mac. The music buttons, Mission Control and lock screen haven't been tried for real yet either, and some music players may not respond.
 
 ### What needs a permission, and what doesn't
 
@@ -155,7 +155,7 @@ Reading finger positions uses a private part of macOS, and the App Store doesn't
 
 ## Privacy
 
-Macropad never goes online. It has no account and no analytics, and your settings stay in one file on your Mac. While you use your Mac, it sees that the hold key is down and that another key was pressed, never which one. The only keys it saves are the shortcuts you record yourself. Read the [privacy policy](PRIVACY.md).
+Macropad never goes online. It has no account and no analytics, and your settings stay in one file on your Mac. While you use your Mac, it sees that the hold key is down and that another key was pressed, never which one. The only keys it saves are the shortcuts you record yourself. Read the full policy in [PRIVACY.md](PRIVACY.md) or [on the web](https://irfanabdulhameed.vercel.app/macropad/privacy/).
 
 ## Build it yourself
 
