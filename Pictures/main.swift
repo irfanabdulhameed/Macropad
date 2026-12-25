@@ -4,7 +4,10 @@ import SwiftUI
 // Pictures <what> <folder> [icon]     what: hero, apps, fine or stills.   PICK="1.5,3" draws only those moments.
 @MainActor func save<V: View>(_ v: V, _ path: String, round: CGFloat = 20) {
     let r = ImageRenderer(content: v.clipShape(RoundedRectangle(cornerRadius: round, style: .continuous))); r.scale = 2
-    guard let c = r.cgImage, let d = NSBitmapImageRep(cgImage: c).representation(using: .png, properties: [:]) else { print("couldn't draw \(path)"); exit(1) }
+    // Some views come back in the wider Display P3 colours, and img2webp drops that label, which turns those frames grey. So everything is saved in sRGB.
+    guard let drawn = r.cgImage, let x = CGContext(data: nil, width: drawn.width, height: drawn.height, bitsPerComponent: 8, bytesPerRow: 0, space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { print("couldn't draw \(path)"); exit(1) }
+    x.draw(drawn, in: CGRect(x: 0, y: 0, width: drawn.width, height: drawn.height))
+    guard let c = x.makeImage(), let d = NSBitmapImageRep(cgImage: c).representation(using: .png, properties: [:]) else { print("couldn't save \(path)"); exit(1) }
     try! d.write(to: URL(fileURLWithPath: path))
 }
 let a = CommandLine.arguments, out = a[2]; NSApplication.shared.setActivationPolicy(.prohibited); Kit.flat = true
